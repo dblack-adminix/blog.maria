@@ -1,0 +1,25 @@
+node_modules
+dist
+dist-ssr
+.DS_Store
+*.local
+.env
+.env.*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Logs
+*.log
+cf.log
+lt.log
+lt.err
+scripts/logs/
+
+# Database (keep structure, ignore data)
+server/data/blog.db
+
+# Archives
+*.zip
+

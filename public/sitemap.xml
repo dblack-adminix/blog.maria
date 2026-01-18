@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://example.com/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/blog</loc>
+  </url>
+  <url>
+    <loc>https://example.com/blog/yaroslavl-weekend</loc>
+  </url>
+  <url>
+    <loc>https://example.com/blog/pskov-slow</loc>
+  </url>
+  <url>
+    <loc>https://example.com/blog/murmansk-northern</loc>
+  </url>
+  <url>
+    <loc>https://example.com/blog/nizhny-embankment</loc>
+  </url>
+  <url>
+    <loc>https://example.com/blog/kazan-coffee</loc>
+  </url>
+  <url>
+    <loc>https://example.com/blog/vladivostok-breeze</loc>
+  </url>
+  <url>
+    <loc>https://example.com/about</loc>
+  </url>
+  <url>
+    <loc>https://example.com/contacts</loc>
+  </url>
+</urlset>
+
